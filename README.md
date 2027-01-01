@@ -52,10 +52,10 @@ Built for **NVIDIA GeForce** & **AMD Radeon** — smooth UI, zero telemetry, one
 | :--- | :--- |
 | **Smart Folder Detection** | Browse, paste, or drag & drop your `AURA` main folder to automatically find `data/<USERID>/settings.ini` (supports multiple UserID folders). |
 | **Auto Hardware Detection** | Reads your **GPU, real VRAM, CPU, and RAM** locally and asks confirmation before auto-filling menus. |
-| **2 Graphics Modes per GPU** | Switch anytime between **`1 ) Performance`** *(Frame Gen OFF — max FPS & lowest latency)* and **`2 ) Quality`** *(Frame Gen `2x` ON — sharper visuals)*. |
+| **3 Graphics Modes per GPU** | Switch anytime between **`1 ) Performance`** *(Frame Gen OFF — max FPS & lowest latency)*, **`2 ) Quality`** *(Frame Gen `2x` ON — sharper visuals)*, and **`3 ) Experimental Ultra Performance`** *(`EXP` — aggressive FPS tweaks without lowering resolution)*. |
 | **Dynamic Brand UI** | Automatically switches between **NVIDIA Green** and **AMD Radeon Red** accents based on your GPU. |
 | **Monitor-Matched Resolution** | Computes clean aspect-matched resolutions (`720p` / `950p` / `1080p` / `1440p` / native) that never exceed your display. |
-| **Smart Diff Detection** | Reads your existing `settings.ini` first — turns **green (`Already Applied`)** when matched or **red/amber (`Apply Optimization`)** when changes are needed. |
+| **Smart Diff Detection** | Automatically reads your current `settings.ini`, displays a live `Current:` summary, checks all 3 presets at once, highlights **`✓ Applied`**, and auto-selects the matching mode. |
 | **Launcher Safety Check** | Detects if `Aura Launcher.exe` is running, asks confirmation to close & restart it cleanly, and provides a one-click **`Open Launcher`** button. |
 | **Backup & Restore** | Automatically saves `settings.ini.vortexopti.bak` before first edit — revert to original settings in one click. |
 | **Built-in Auto-Updater** | Checks GitHub Releases automatically on startup and updates `Setup.exe` seamlessly in-place. Click the **`v1.0.0`** badge to check manually anytime. |
@@ -108,9 +108,9 @@ Beyond your GPU series, Aura VortexOpti fine-tunes settings using your **VRAM, C
 ## 📥 Download & Install
 
 1. Go to [**Latest Release**](https://github.com/vortexcrypx/Aura-VortexOptimizer/releases/latest).
-2. Download **`Aura-VortexOpti-v1.0.0-Setup.exe`** *(Windows 10 / 11, 64-bit)*.
+2. Download **`Aura-VortexOpti-v1.2.0-Setup.exe`** *(Windows 10 / 11, 64-bit)*.
 3. Run the installer, review the License, Terms & Privacy Policy, and finish setup.
-4. Launch **Aura VortexOpti**, pick your **`AURA`** folder, confirm your hardware, choose **`Performance`** or **`Quality`**, and click **`Apply Optimization`**.
+4. Launch **Aura VortexOpti**, pick your **`AURA`** folder, confirm your hardware, choose **`Performance`**, **`Quality`**, or **`Experimental Ultra Performance`**, and click **`Apply Optimization`**. *(Automatically sets optimal `card_budget` & `stream_budget` too!)*
 
 > **Auto-Updates:** Future updates install automatically when prompted inside the app — your saved folder and original `settings.ini` backup are always preserved.
 
