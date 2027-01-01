@@ -2,6 +2,12 @@
 
 All notable releases of **Aura VortexOpti** will be documented here.
 
+## [v1.2.1] — 2027-01-01
+
+### Fixed
+- **Auto-Updater Config Lookup in Packaged Builds** — Fixed an issue where `electron-builder` stripped `build.publish` from packaged `package.json`, preventing `v1.0.0–v1.2.0` from seeing new releases automatically. The updater now reads `resources/app-update.yml` directly (with official repo fallback).
+  - *Note:* Existing `v1.0.0` / `v1.2.0` users should install `v1.2.1` manually once; all future updates will auto-prompt and install inside the app.
+
 ## [v1.2.0] — 2027-01-01
 
 ### Added

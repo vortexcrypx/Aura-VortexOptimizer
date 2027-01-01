@@ -108,7 +108,7 @@ Beyond your GPU series, Aura VortexOpti fine-tunes settings using your **VRAM, C
 ## 📥 Download & Install
 
 1. Go to [**Latest Release**](https://github.com/vortexcrypx/Aura-VortexOptimizer/releases/latest).
-2. Download **`Aura-VortexOpti-v1.2.0-Setup.exe`** *(Windows 10 / 11, 64-bit)*.
+2. Download **`Aura-VortexOpti-v1.2.1-Setup.exe`** *(Windows 10 / 11, 64-bit)*.
 3. Run the installer, review the License, Terms & Privacy Policy, and finish setup.
 4. Launch **Aura VortexOpti**, pick your **`AURA`** folder, confirm your hardware, choose **`Performance`**, **`Quality`**, or **`Experimental Ultra Performance`**, and click **`Apply Optimization`**. *(Automatically sets optimal `card_budget` & `stream_budget` too!)*
 
